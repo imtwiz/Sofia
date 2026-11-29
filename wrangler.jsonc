@@ -1,0 +1,12 @@
+{
+  "name": "sofia",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public"
+  },
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "sofiasherbourne.com", "custom_domain": true },
+    { "pattern": "www.sofiasherbourne.com", "custom_domain": true }
+  ]
+}
