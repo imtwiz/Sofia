@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sofia [LAST NAME] | Catcher / Utility | Class of [GRAD YEAR]</title>
+<meta name="description" content="Softball recruiting profile for Sofia [LAST NAME], catcher and utility player. 14U/16U, USSSA and SPF experience. Trains at the Wil Nieves Academy in Kissimmee, FL.">
+<style>
+  :root{
+    --navy:#0b1f3a; --navy-2:#132d52; --red:#d62839; --sky:#3a86ff;
+    --cream:#f7f5f0; --ink:#1b1b1b; --muted:#6b7280; --line:#e5e7eb;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+  a{color:var(--sky)}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+
+  /* Nav */
+  nav{position:sticky;top:0;z-index:50;background:rgba(11,31,58,.96);backdrop-filter:blur(6px)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .logo{color:#fff;font-weight:800;letter-spacing:.5px;text-decoration:none;font-size:1.1rem}
+  .logo span{color:var(--red)}
+  nav ul{display:flex;gap:22px;list-style:none}
+  nav ul a{color:#dbe4f0;text-decoration:none;font-size:.92rem;font-weight:600}
+  nav ul a:hover{color:#fff}
+  @media(max-width:760px){nav ul{display:none}}
+
+  /* Hero */
+  .hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 60%,#1d3f73 100%);color:#fff;padding:70px 0 80px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;border:40px solid rgba(214,40,57,.18)}
+  .hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;position:relative;z-index:1}
+  .eyebrow{display:inline-block;background:var(--red);color:#fff;font-size:.78rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:5px 12px;border-radius:4px;margin-bottom:16px}
+  .hero h1{font-size:clamp(2.6rem,6vw,4.2rem);line-height:1.05;font-weight:900}
+  .hero h1 .num{color:var(--red)}
+  .hero .pos{font-size:1.25rem;color:#c7d4e6;margin:10px 0 22px;font-weight:600}
+  .quick{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:26px}
+  .quick div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:12px}
+  .quick b{display:block;font-size:1.25rem}
+  .quick small{color:#aebfd6;font-size:.75rem;text-transform:uppercase;letter-spacing:1px}
+  .btn{display:inline-block;padding:12px 22px;border-radius:8px;font-weight:700;text-decoration:none;margin-right:10px;margin-bottom:10px}
+  .btn-red{background:var(--red);color:#fff}
+  .btn-ghost{border:2px solid #fff;color:#fff}
+  .photo{aspect-ratio:4/5;border-radius:16px;background:repeating-linear-gradient(45deg,#1f3b66,#1f3b66 12px,#24446f 12px,#24446f 24px);border:3px dashed rgba(255,255,255,.35);display:flex;align-items:center;justify-content:center;text-align:center;color:#c7d4e6;font-weight:600;padding:20px}
+  .photo img{width:100%;height:100%;object-fit:cover;border-radius:13px}
+  @media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.photo{max-width:380px}}
+
+  /* Sections */
+  section{padding:70px 0}
+  section.alt{background:#fff}
+  h2{font-size:2rem;font-weight:900;color:var(--navy);margin-bottom:8px}
+  h2 + .sub{color:var(--muted);margin-bottom:34px}
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  @media(max-width:860px){.grid-2,.grid-3{grid-template-columns:1fr}.grid-4{grid-template-columns:1fr 1fr}}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+  section.alt .card{background:var(--cream)}
+  .card h3{color:var(--navy);font-size:1.1rem;margin-bottom:10px}
+  .ph{background:#fff4c2;padding:0 4px;border-radius:3px;font-weight:600}
+
+  table{width:100%;border-collapse:collapse}
+  td{padding:10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  td:first-child{color:var(--muted);width:45%;font-weight:600}
+
+  .stat{background:var(--navy);color:#fff;border-radius:14px;padding:22px;text-align:center}
+  .stat b{display:block;font-size:2rem;font-weight:900;color:#fff}
+  .stat span{font-size:.8rem;letter-spacing:1px;text-transform:uppercase;color:#aebfd6}
+  .stat em{display:block;font-style:normal;font-size:.75rem;color:#7f93b0;margin-top:4px}
+
+  .video{aspect-ratio:16/9;background:#0e0e0e;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#888;text-align:center;padding:20px;font-weight:600}
+  .video iframe{width:100%;height:100%;border:0;border-radius:14px}
+  .video-label{margin-top:10px;font-weight:700;color:var(--navy)}
+
+  .timeline{border-left:3px solid var(--red);padding-left:24px}
+  .timeline .item{position:relative;margin-bottom:26px}
+  .timeline .item::before{content:"";position:absolute;left:-33px;top:6px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid var(--red)}
+  .timeline .yr{font-size:.8rem;font-weight:800;color:var(--red);letter-spacing:1px}
+  .timeline h4{color:var(--navy);font-size:1.05rem}
+  .timeline p{color:var(--muted);font-size:.95rem}
+
+  .train{background:linear-gradient(135deg,var(--red),#a3172a);color:#fff;border-radius:18px;padding:40px;display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center}
+  .train h2{color:#fff}
+  .train p{color:#ffe1e4}
+  .train ul{list-style:none;margin-top:14px}
+  .train li{padding:6px 0 6px 26px;position:relative}
+  .train li::before{content:"✓";position:absolute;left:0;font-weight:900}
+  @media(max-width:860px){.train{grid-template-columns:1fr;padding:28px}}
+
+  .sched td:first-child{width:22%}
+  .tag{display:inline-block;font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:20px;background:#e8eefc;color:var(--sky)}
+
+  .contact{background:var(--navy);color:#fff}
+  .contact h2{color:#fff}
+  .contact .sub{color:#aebfd6}
+  .contact .card{background:var(--navy-2);border-color:#24446f;color:#fff}
+  .contact .card h3{color:#fff}
+  .contact a{color:#9cc2ff}
+
+  footer{background:#071528;color:#7f93b0;text-align:center;padding:24px 0;font-size:.85rem}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo">SOFIA <span>#[00]</span></a>
+    <ul>
+      <li><a href="#profile">Profile</a></li>
+      <li><a href="#metrics">Metrics</a></li>
+      <li><a href="#video">Video</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#training">Training</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Class of [GRAD YEAR] · Softball</span>
+      <h1>Sofia [LAST NAME] <span class="num">#[00]</span></h1>
+      <p class="pos">Catcher · Utility Player · 14U / 16U</p>
+      <div class="quick">
+        <div><b>5'4"</b><small>Height</small></div>
+        <div><b>105 lbs</b><small>Weight</small></div>
+        <div><b>[R/R]</b><small>Bats / Throws</small></div>
+      </div>
+      <a href="#video" class="btn btn-red">Watch Skills Video</a>
+      <a href="#contact" class="btn btn-ghost">Contact</a>
+    </div>
+    <div class="photo">
+      <!-- Replace this text with: <img src="images/sofia-hero.jpg" alt="Sofia catching"> -->
+      Action photo placeholder<br>(images/sofia-hero.jpg)
+    </div>
+  </div>
+</header>
+
+<!-- PROFILE -->
+<section id="profile">
+  <div class="wrap">
+    <h2>Player Profile</h2>
+    <p class="sub">The essentials for coaches and recruiters.</p>
+    <div class="grid-2">
+      <div class="card">
+        <h3>About Sofia</h3>
+        <p>Sofia is a versatile catcher and utility player with experience competing at the 14U and 16U levels in both USSSA and SPF tournament play. She trains year-round with former MLB catcher Wil Nieves at the Wil Nieves Academy in Kissimmee, Florida.</p>
+        <p style="margin-top:12px"><span class="ph">[Add 2–3 sentences in Sofia's own voice: what she loves about catching, her work ethic, leadership, goals for college.]</span></p>
+      </div>
+      <div class="card">
+        <h3>At a Glance</h3>
+        <table>
+          <tr><td>Primary Position</td><td>Catcher</td></tr>
+          <tr><td>Secondary</td><td>Utility (<span class="ph">[1B / 3B / OF]</span>)</td></tr>
+          <tr><td>Height / Weight</td><td>5'4" / 105 lbs</td></tr>
+          <tr><td>Bats / Throws</td><td><span class="ph">[R / R]</span></td></tr>
+          <tr><td>Grad Year</td><td><span class="ph">[YEAR]</span></td></tr>
+          <tr><td>Hometown</td><td><span class="ph">[City], FL</span></td></tr>
+          <tr><td>Heritage</td><td>Puerto Rican, Caucasian &amp; Chinese</td></tr>
+          <tr><td>Current Team</td><td><span class="ph">[Travel Team Name]</span></td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- METRICS -->
+<section id="metrics" class="alt">
+  <div class="wrap">
+    <h2>Skills &amp; Metrics</h2>
+    <p class="sub">Measured numbers. Updated <span class="ph">[MONTH YEAR]</span>.</p>
+    <div class="grid-4">
+      <div class="stat"><b>[0.00]</b><span>Pop Time</span><em>seconds</em></div>
+      <div class="stat"><b>[00]</b><span>Throw Velo</span><em>mph (from knees / standing)</em></div>
+      <div class="stat"><b>[00]</b><span>Exit Velo</span><em>mph</em></div>
+      <div class="stat"><b>[0.00]</b><span>Home to 1st</span><em>seconds</em></div>
+      <div class="stat"><b>[.000]</b><span>Batting Avg</span><em>[season]</em></div>
+      <div class="stat"><b>[.000]</b><span>On-Base %</span><em>[season]</em></div>
+      <div class="stat"><b>[.000]</b><span>Fielding %</span><em>[season]</em></div>
+      <div class="stat"><b>[00]</b><span>Runners Caught</span><em>[season]</em></div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section id="video">
+  <div class="wrap">
+    <h2>Skills Video</h2>
+    <p class="sub">Catching, throwing, blocking, hitting, and fielding.</p>
+    <div class="grid-2">
+      <div>
+        <div class="video">
+          <!-- Replace with: <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe> -->
+          YouTube embed placeholder<br>Catching / Pop Time / Blocking
+        </div>
+        <p class="video-label">Catching Skills</p>
+      </div>
+      <div>
+        <div class="video">
+          <!-- Replace with: <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe> -->
+          YouTube embed placeholder<br>Hitting / Infield / Outfield
+        </div>
+        <p class="video-label">Hitting &amp; Utility Skills</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="alt">
+  <div class="wrap">
+    <h2>Playing Experience</h2>
+    <p class="sub">Travel ball, tournaments, and school.</p>
+    <div class="grid-2">
+      <div class="timeline">
+        <div class="item">
+          <div class="yr">[YEAR] – PRESENT</div>
+          <h4>16U · [Team Name]</h4>
+          <p>SPF / USSSA · Catcher, [Utility positions]. <span class="ph">[Key tournaments, finishes]</span></p>
+        </div>
+        <div class="item">
+          <div class="yr">[YEAR] – [YEAR]</div>
+          <h4>14U · [Team Name]</h4>
+          <p>USSSA / SPF · Catcher, [Utility positions]. <span class="ph">[Key tournaments, finishes]</span></p>
+        </div>
+        <div class="item">
+          <div class="yr">[YEAR]</div>
+          <h4>[School Name] Softball</h4>
+          <p><span class="ph">[JV / Varsity, position, notes]</span></p>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Honors &amp; Highlights</h3>
+        <ul style="padding-left:18px">
+          <li><span class="ph">[USSSA tournament — finish / All-Tournament]</span></li>
+          <li><span class="ph">[SPF event — finish / award]</span></li>
+          <li><span class="ph">[Showcase / camp attended]</span></li>
+          <li><span class="ph">[School honor]</span></li>
+        </ul>
+        <h3 style="margin-top:22px">Academics</h3>
+        <table>
+          <tr><td>School</td><td><span class="ph">[School Name]</span></td></tr>
+          <tr><td>GPA</td><td><span class="ph">[0.00 unweighted / 0.00 weighted]</span></td></tr>
+          <tr><td>Test Scores</td><td><span class="ph">[PSAT / SAT / ACT]</span></td></tr>
+          <tr><td>Academic Interests</td><td><span class="ph">[Intended major]</span></td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAINING -->
+<section id="training">
+  <div class="wrap">
+    <div class="train">
+      <div>
+        <h2>Training</h2>
+        <p>Sofia trains at the <strong>Wil Nieves Academy</strong> in Kissimmee, FL, under former MLB catcher Wil Nieves.</p>
+        <ul>
+          <li>Receiving, framing &amp; blocking</li>
+          <li>Footwork &amp; pop-time mechanics</li>
+          <li>Game management &amp; pitcher communication</li>
+          <li><span>[Hitting / strength program details]</span></li>
+        </ul>
+      </div>
+      <div class="photo" style="aspect-ratio:1/1;background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.5);color:#fff">
+        <!-- Replace with: <img src="images/training.jpg" alt="Sofia training at the Wil Nieves Academy"> -->
+        Training photo placeholder<br>(images/training.jpg)
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section id="schedule" class="alt">
+  <div class="wrap">
+    <h2>Upcoming Schedule</h2>
+    <p class="sub">Come see Sofia play.</p>
+    <div class="card">
+      <table class="sched">
+        <tr><td>[Date]</td><td><strong>[Tournament Name]</strong> <span class="tag">USSSA</span><br><span style="color:var(--muted)">[City, State] · [Field/Complex]</span></td></tr>
+        <tr><td>[Date]</td><td><strong>[Tournament Name]</strong> <span class="tag">SPF</span><br><span style="color:var(--muted)">[City, State] · [Field/Complex]</span></td></tr>
+        <tr><td>[Date]</td><td><strong>[Showcase / Camp]</strong> <span class="tag">Showcase</span><br><span style="color:var(--muted)">[City, State]</span></td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="sub">Coaches and recruiters, please reach out to a parent or coach below.</p>
+    <div class="grid-3">
+      <div class="card">
+        <h3>Parent</h3>
+        <p>Alan Sherbourne<br>
+        <a href="mailto:[parent-email@example.com]">[parent-email@example.com]</a><br>
+        [Phone]</p>
+      </div>
+      <div class="card">
+        <h3>Travel Coach</h3>
+        <p>[Coach Name] · [Team]<br>
+        <a href="mailto:[coach@example.com]">[coach@example.com]</a><br>
+        [Phone]</p>
+      </div>
+      <div class="card">
+        <h3>Player</h3>
+        <p>Sofia [LAST NAME]<br>
+        <a href="mailto:[sofia@example.com]">[sofia-recruiting@example.com]</a><br>
+        <a href="#">[Instagram / X handle]</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © <span id="yr"></span> Sofia [LAST NAME] · Catcher / Utility · Class of [GRAD YEAR]
+</footer>
+
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
