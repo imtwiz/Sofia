@@ -95,6 +95,13 @@
   table.gc td{text-align:center;padding:10px 6px;width:auto;color:var(--ink);font-weight:400}
   table.gc td:first-child{text-align:left;font-weight:600}
   table.gc tfoot td{font-weight:800;color:var(--navy);border-top:2px solid var(--navy);border-bottom:none}
+  .vgroup{color:var(--navy);font-size:1.15rem;margin:26px 0 12px;padding-left:10px;border-left:4px solid var(--red)}
+  .clips{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+  .clip{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .clip video{width:100%;aspect-ratio:16/9;display:block;background:#000}
+  .clip figcaption{padding:12px 14px}
+  .clip figcaption strong{display:block;color:var(--navy)}
+  .clip figcaption span{font-size:.85rem;color:var(--muted)}
   .sched td:first-child{width:22%}
   .tag{display:inline-block;font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:20px;background:#e8eefc;color:var(--sky)}
 
@@ -138,7 +145,7 @@
         <div><b>97 lbs</b><small>Weight</small></div>
         <div><b>R / R</b><small>Bats / Throws</small></div>
       </div>
-      <a href="#video" class="btn btn-red">Watch Skills Video</a>
+      <a href="#video" class="btn btn-red">Watch Game Video</a>
       <a href="#contact" class="btn btn-ghost">Contact</a>
       <p style="margin-top:6px;color:#ffd2d7;font-weight:700">Available for guest play · Spring 2027</p>
     </div>
@@ -156,7 +163,7 @@
     <div class="grid-2">
       <div class="card">
         <h3>About Sofia</h3>
-        <p>Sofia is a versatile catcher and utility player with experience competing at the 14U and 16U levels in both USSSA and SPF tournament play. She is a very aggressive baserunner who puts pressure on the defense every time she reaches. In Fall 2026 she guest played with Osceola Spark 14U and Look What You Made Me Brew, and she is currently training with the St. Cloud High School feeder program and at the <a href="https://wilnievesacademy.com/" target="_blank" rel="noopener">Wil Nieves Academy</a>. She is open to guest play opportunities for Spring 2027. At the academy in Kissimmee she trains year-round under former MLB catcher <a href="https://en.wikipedia.org/wiki/Wil_Nieves" target="_blank" rel="noopener">Wil Nieves</a>.</p>
+        <p>Sofia is a versatile catcher and utility player with experience competing at the 14U and 16U levels in both USSSA and SPF tournament play. She is a very aggressive baserunner who puts pressure on the defense every time she reaches. In Fall 2026 she guest played with Osceola Spark 14U and Look What You Made Me Brew, and she is currently training at the <a href="https://wilnievesacademy.com/" target="_blank" rel="noopener">Wil Nieves Academy</a> and with the St. Cloud High School feeder program. She is open to guest play opportunities for Spring 2027. At the academy in Kissimmee she trains year-round under former MLB catcher <a href="https://en.wikipedia.org/wiki/Wil_Nieves" target="_blank" rel="noopener">Wil Nieves</a>.</p>
         <p style="margin-top:12px"><span class="ph">[Add 2–3 sentences in Sofia's own voice: what she loves about catching, her work ethic, leadership, goals for college.]</span></p>
       </div>
       <div class="card">
@@ -170,8 +177,10 @@
           <tr><td>Grad Year</td><td>2032</td></tr>
           <tr><td>Hometown</td><td>St. Cloud, FL</td></tr>
           <tr><td>Heritage</td><td>Puerto Rican, Caucasian &amp; Chinese</td></tr>
-          <tr><td>Currently</td><td>Training with the St. Cloud High School feeder program and at the Wil Nieves Academy</td></tr>
+          <tr><td>Currently</td><td>Training at the <a href="https://wilnievesacademy.com/" target="_blank" rel="noopener">Wil Nieves Academy</a> and with the St. Cloud High School feeder program</td></tr>
           <tr><td>Availability</td><td><strong>Open to guest play for Spring 2027</strong></td></tr>
+          <tr><td>Travel</td><td>U.S.-based; willing to travel internationally for tournaments</td></tr>
+          <tr><td>Travel Ready</td><td>Valid U.S. passport · immunizations current · cleared physical</td></tr>
         </table>
       </div>
     </div>
@@ -224,23 +233,60 @@
 <!-- VIDEO -->
 <section id="video">
   <div class="wrap">
-    <h2>Skills Video</h2>
-    <p class="sub">Catching, throwing, blocking, hitting, and fielding.</p>
-    <div class="grid-2">
-      <div>
-        <div class="video">
-          <!-- Replace with: <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe> -->
-          YouTube embed placeholder<br>Catching / Pop Time / Blocking
-        </div>
-        <p class="video-label">Catching Skills</p>
-      </div>
-      <div>
-        <div class="video">
-          <!-- Replace with: <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe> -->
-          YouTube embed placeholder<br>Hitting / Infield / Outfield
-        </div>
-        <p class="video-label">Hitting &amp; Utility Skills</p>
-      </div>
+    <h2>Game Video</h2>
+    <p class="sub">GameChanger highlights from live games. Tap any clip to play.</p>
+    <h3 class="vgroup">Catching</h3>
+    <div class="clips">
+        <figure class="clip">
+          <video controls preload="none" playsinline poster="videos/caught-stealing-wahoos.jpg"><source src="videos/caught-stealing-wahoos.mp4" type="video/mp4"></video>
+          <figcaption><strong>Caught Stealing</strong><span>Throws out a base stealer · Pensacola Wahoos, Fall 2025</span></figcaption>
+        </figure>
+        <figure class="clip">
+          <video controls preload="none" playsinline poster="videos/dropped-third-strike-spark12u.jpg"><source src="videos/dropped-third-strike-spark12u.mp4" type="video/mp4"></video>
+          <figcaption><strong>Dropped 3rd Strike, Batter Out</strong><span>Recovers and completes the out · Osceola Spark 12U vs. EA Bulldogs</span></figcaption>
+        </figure>
+        <figure class="clip">
+          <video controls preload="none" playsinline poster="videos/double-play-spark12u.jpg"><source src="videos/double-play-spark12u.mp4" type="video/mp4"></video>
+          <figcaption><strong>Double Play</strong><span>Osceola Spark 12U @ FL Stars Fastpitch Traver</span></figcaption>
+        </figure>
+        <figure class="clip">
+          <video controls preload="none" playsinline poster="videos/out-cage-guinn-spark12u.jpg"><source src="videos/out-cage-guinn-spark12u.mp4" type="video/mp4"></video>
+          <figcaption><strong>Out Behind the Plate</strong><span>Osceola Spark 12U @ CAGE Guinn</span></figcaption>
+        </figure>
+    </div>
+    <h3 class="vgroup">Fielding</h3>
+    <div class="clips">
+        <figure class="clip">
+          <video controls preload="none" playsinline poster="videos/batter-out-spark12u.jpg"><source src="videos/batter-out-spark12u.mp4" type="video/mp4"></video>
+          <figcaption><strong>Batter Out, Runners Advance</strong><span>Osceola Spark 12U vs. EA Bulldogs</span></figcaption>
+        </figure>
+        <figure class="clip">
+          <video controls preload="none" playsinline poster="videos/out-flamingos-spark12u.jpg"><source src="videos/out-flamingos-spark12u.mp4" type="video/mp4"></video>
+          <figcaption><strong>Fielding Out</strong><span>Osceola Spark 12U vs. Central Florida Flamingos</span></figcaption>
+        </figure>
+        <figure class="clip">
+          <video controls preload="none" playsinline poster="videos/out-lady-vanguards-spark12u.jpg"><source src="videos/out-lady-vanguards-spark12u.mp4" type="video/mp4"></video>
+          <figcaption><strong>Fielding Out</strong><span>Osceola Spark 12U vs. Lady Vanguards</span></figcaption>
+        </figure>
+    </div>
+    <h3 class="vgroup">Hitting</h3>
+    <div class="clips">
+        <figure class="clip">
+          <video controls preload="none" playsinline poster="videos/double-brew.jpg"><source src="videos/double-brew.mp4" type="video/mp4"></video>
+          <figcaption><strong>Double</strong><span>Look What You Made Me Brew @ Dirt Dogs 14U, Fall 2026</span></figcaption>
+        </figure>
+        <figure class="clip">
+          <video controls preload="none" playsinline poster="videos/double-spark14u.jpg"><source src="videos/double-spark14u.mp4" type="video/mp4"></video>
+          <figcaption><strong>Double</strong><span>Osceola Spark 14U @ Riptide 2K32, Fall 2026</span></figcaption>
+        </figure>
+        <figure class="clip">
+          <video controls preload="none" playsinline poster="videos/single-brew.jpg"><source src="videos/single-brew.mp4" type="video/mp4"></video>
+          <figcaption><strong>Single</strong><span>Look What You Made Me Brew vs. ATB Dirty Birds 14U, Fall 2026</span></figcaption>
+        </figure>
+        <figure class="clip">
+          <video controls preload="none" playsinline poster="videos/single-spark14u.jpg"><source src="videos/single-spark14u.mp4" type="video/mp4"></video>
+          <figcaption><strong>Single</strong><span>Osceola Spark 14U @ Riptide 2K32, Fall 2026</span></figcaption>
+        </figure>
     </div>
   </div>
 </section>
@@ -254,7 +300,7 @@
       <div class="timeline">
         <div class="item">
           <div class="yr">NOW</div>
-          <h4>St. Cloud HS Feeder Program &amp; Wil Nieves Academy</h4>
+          <h4><a href="https://wilnievesacademy.com/" target="_blank" rel="noopener">Wil Nieves Academy</a> &amp; St. Cloud HS Feeder Program</h4>
           <p>Training. Open to guest play for Spring 2027.</p>
         </div>
         <div class="item">
@@ -344,25 +390,19 @@
 <section id="contact" class="contact">
   <div class="wrap">
     <h2>Contact</h2>
-    <p class="sub">Coaches and recruiters, please reach out to a parent or coach below.</p>
-    <div class="grid-3">
+    <p class="sub">Coaches and recruiters, please contact Sofia's father, Alan Sherbourne.</p>
+    <div class="grid-2">
       <div class="card">
-        <h3>Parent</h3>
-        <p>Alan Sherbourne<br>
-        <a href="mailto:[parent-email@example.com]">[parent-email@example.com]</a><br>
-        [Phone]</p>
+        <h3>Alan Sherbourne · Parent</h3>
+        <p style="font-size:1.1rem;line-height:2">
+          📞 <a href="tel:+17279001950">1-727-900-1950</a><br>
+          ✉️ <a href="mailto:imtwiz@gmail.com">imtwiz@gmail.com</a>
+        </p>
       </div>
       <div class="card">
-        <h3>Travel Coach</h3>
-        <p>[Coach Name] · [Team]<br>
-        <a href="mailto:[coach@example.com]">[coach@example.com]</a><br>
-        [Phone]</p>
-      </div>
-      <div class="card">
-        <h3>Player</h3>
-        <p>Sofia Sherbourne<br>
-        <a href="mailto:[sofia@example.com]">[sofia-recruiting@example.com]</a><br>
-        <a href="#">[Instagram / X handle]</a></p>
+        <h3>Travel &amp; Availability</h3>
+        <p>U.S.-based and willing to travel internationally for tournaments. Valid U.S. passport, immunizations current, and cleared physical.</p>
+        <p style="margin-top:10px"><strong>Open to guest play for Spring 2027.</strong></p>
       </div>
     </div>
   </div>
