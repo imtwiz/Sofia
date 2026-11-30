@@ -213,10 +213,10 @@ table.gc tfoot td{font-weight:800;color:var(--navy);border-top:3px solid var(--n
 .drills{list-style:none;margin-top:30px;border-top:1px solid rgba(255,255,255,.25);counter-reset:d}
 .drills li{font-family:var(--display);font-weight:800;font-size:1.7rem;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.25)}
 .train-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.train-photos figure:first-child{grid-column:1 / -1}
-.train-photos img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:4px}
+.train-photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
 .train-photos figcaption{font-size:.85rem;color:#A9B8D3;margin-top:6px}
 @media (max-width:880px){.train-grid{grid-template-columns:1fr;gap:36px}}
+@media (max-width:520px){.train-photos{grid-template-columns:1fr}.train-photos img{aspect-ratio:4/3}}
 
 /* contact */
 .contact-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:64px}
@@ -655,7 +655,7 @@ footer .credit a{color:#A9B8D3}
       </ul>
     </div>
     <div class="train-photos">
-      <figure><img src="images/training-wil-nieves-1.jpg" alt="Wil Nieves throwing to Sofia as she receives in her catcher's stance at the Wil Nieves Academy" loading="lazy"><figcaption>Receiving work with Wil Nieves</figcaption></figure>
+      <figure><img style="object-position:right center" src="images/training-wil-nieves-1.jpg" alt="Wil Nieves throwing to Sofia as she receives in her catcher's stance at the Wil Nieves Academy" loading="lazy"><figcaption>Receiving work with Wil Nieves</figcaption></figure>
       <figure><img style="object-position:center 20%" src="images/training-wil-nieves-2.jpg" alt="Sofia in catcher's gear with Wil Nieves after a session at the Wil Nieves Academy" loading="lazy"><figcaption>After a session at the academy</figcaption></figure>
     </div>
   </div>
