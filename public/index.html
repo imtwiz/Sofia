@@ -77,7 +77,8 @@ section{padding:96px 0}
 .hero-photo{position:relative;aspect-ratio:900/1049;width:112%;margin-left:-6%}
 .stage-panel{position:absolute;left:0;right:0;top:15%;bottom:0;border-radius:8px 8px 0 0;overflow:hidden;background:radial-gradient(120% 80% at 50% 100%,#1C5AA8 0,#123F7C 45%,#0D2F5E 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);transition:transform .5s var(--ease)}
 .stage-panel::before{content:"";position:absolute;inset:0;opacity:.12;background-image:repeating-linear-gradient(90deg,#fff 0 1px,transparent 1px 22px),repeating-linear-gradient(0deg,#fff 0 1px,transparent 1px 22px);mask-image:linear-gradient(to top,#000,transparent 75%);-webkit-mask-image:linear-gradient(to top,#000,transparent 75%)}
-.chalk{position:absolute;left:0;right:0;bottom:0;width:100%;height:60%}
+.chalk{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto}
+.chalk .plate{fill:rgba(255,255,255,.18)}
 .chalk path{fill:none;stroke:rgba(255,255,255,.55);stroke-width:2.2;stroke-linejoin:round}
 .stage-figure{position:absolute;inset:0;transition:transform .5s var(--ease);filter:drop-shadow(0 24px 30px rgba(3,14,34,.55))}
 .stage-figure img{width:100%;height:100%;object-fit:contain;object-position:bottom center}
@@ -391,7 +392,7 @@ footer .credit a{color:#A9B8D3}
   <div class="wrap">
     <div class="hero-photo" id="stage">
       <div class="stage-panel" aria-hidden="true">
-        <svg class="chalk" viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice"><path d="M170 250 L230 250 L230 268 L200 290 L170 268 Z"/><path d="M60 300 L95 150 L160 150 L140 300 M340 300 L305 150 L240 150 L260 300"/></svg>
+        <svg class="chalk" viewBox="0 0 900 520" preserveAspectRatio="xMidYMax meet"><path class="plate" d="M664 440 L694 425 L800 425 L800 455 L694 455 Z"/><path d="M676 398 L838 398 L822 372 L698 372 Z"/><path d="M662 486 L852 486 L874 520 L640 520"/><path d="M800 440 L900 440"/></svg>
       </div>
       <div class="stage-figure">
         <picture>
