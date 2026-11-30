@@ -334,7 +334,10 @@ footer .credit a{color:#A9B8D3}
   html.js [data-reveal="up"]{transform:translateY(28px)}
   html.js [data-reveal="left"]{transform:translateX(-32px)}
   html.js [data-reveal="slide"]{transform:translateX(-40px)}
-  html.js [data-reveal="photo"]{opacity:1;clip-path:inset(0 0 100% 0)}
+  html.js [data-reveal="photo"]{opacity:1;position:relative}
+  html.js [data-reveal="photo"]::before{content:"";position:absolute;inset:-1px;z-index:2;background:var(--night,#0C0420);transform-origin:bottom center;transition:transform .9s var(--ease);transition-delay:var(--d,0s);pointer-events:none}
+  html.js .training [data-reveal="photo"]::before{background:#160936}
+  html.js [data-reveal="photo"].in::before{transform:scaleY(0)}
   html.js [data-reveal].in{opacity:1;transform:none;clip-path:inset(0 0 0 0)}
   /* headings rise from behind a mask */
   html.js h2[data-reveal="mask"]{opacity:1;overflow:hidden;padding-bottom:.08em}
