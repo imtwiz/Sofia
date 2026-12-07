@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add('js')</script>
+<script>(function(){try{var d=document.documentElement;if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('intro-seen'))d.classList.add('intro')}catch(e){}})()</script>
 <title>Sofia Sherbourne | Softball Catcher &amp; Utility, Class of 2032 | St. Cloud, Florida</title>
 <meta name="description" content="Recruiting profile for Sofia Sherbourne #15, a 2032 softball catcher and utility player from St. Cloud, Florida. Career .492 AVG, .582 OBP, 44 stolen bases. Game video, GameChanger stats and contact info.">
 <link rel="canonical" href="https://sofiasherbourne.com/">
@@ -493,9 +494,64 @@ footer{background:#07021A;color:var(--muted);border-top:1px solid var(--line)}
 @keyframes neon-flick{0%{opacity:1}10%{opacity:.25}18%{opacity:1}30%{opacity:.4}38%,100%{opacity:1}}
 @keyframes hum{0%,100%{fill:rgba(33,243,255,.06)}50%{fill:rgba(33,243,255,.14)}}
 
+
+/* =================== 5-SECOND INTRO =================== */
+#intro{display:none}
+html.intro body{overflow:hidden}
+html.intro .hero,html.intro .hero *{animation-play-state:paused!important}
+html.intro #intro{display:grid;position:fixed;inset:0;z-index:1000;place-items:center;overflow:hidden;
+  background:radial-gradient(55% 60% at 50% 45%,rgba(138,59,255,.32),transparent 70%),radial-gradient(40% 40% at 80% 90%,rgba(255,46,154,.2),transparent 70%),#07021A;
+  animation:i-out .6s var(--ease) 4.4s forwards}
+#intro .i-stage{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 20px}
+#intro .i-ball{position:absolute;left:50%;top:42%;width:90px;height:90px;margin:-45px 0 0 -45px;
+  filter:drop-shadow(0 0 8px rgba(255,201,60,.9)) drop-shadow(0 0 22px rgba(255,201,60,.5));opacity:0;
+  animation:i-pitch 1.15s cubic-bezier(.3,.1,.35,1) .15s forwards,i-pop .35s ease-in 1.3s forwards}
+#intro .i-ball.g1{animation-delay:.21s,1.3s;filter:blur(3px)}
+#intro .i-ball.g2{animation-delay:.27s,1.3s;filter:blur(6px)}
+#intro .i-ball circle{fill:#FFE27A;stroke:#FFC93C;stroke-width:3}
+#intro .i-ball.g1 *{opacity:.45}#intro .i-ball.g2 *{opacity:.22}
+#intro .i-ball path{fill:none;stroke:var(--pink);stroke-width:4;stroke-dasharray:5 5}
+#intro .i-flash{position:absolute;left:50%;top:42%;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;
+  border:3px solid var(--cyan);box-shadow:var(--glow-cyan);opacity:0;animation:i-ring .8s ease-out 1.28s forwards}
+#intro .i-first{font-family:var(--script);font-size:clamp(6rem,19vw,13rem);line-height:.8;color:#FFE3F2;text-shadow:var(--glow-pink);
+  opacity:0;animation:neon-on 1.2s steps(1,end) 1.35s forwards}
+#intro .i-last{font-family:var(--display);font-weight:900;font-size:clamp(1.6rem,5vw,3.2rem);color:var(--cyan);text-shadow:var(--glow-cyan);
+  letter-spacing:.9em;margin:.75em 0 0 .32em;opacity:0;animation:i-track .9s var(--ease) 2.15s forwards}
+#intro .i-num{width:clamp(90px,14vw,150px);height:auto;margin-top:14px;overflow:visible}
+#intro .i-num text{font-family:var(--display);font-weight:900;font-size:300px;letter-spacing:-6px;fill:none;stroke:var(--cyan);stroke-width:7;
+  filter:drop-shadow(0 0 6px var(--cyan));stroke-dasharray:1400;stroke-dashoffset:1400;animation:i-draw 1s cubic-bezier(.6,.1,.25,1) 2.5s forwards}
+#intro .i-tag{font-family:var(--display);font-weight:800;font-size:clamp(1rem,2.4vw,1.35rem);letter-spacing:.18em;color:var(--fg-2);
+  margin-top:10px;opacity:0;animation:i-up .6s var(--ease) 3.2s forwards}
+#intro .i-tag b{color:var(--gold);font-weight:900}
+#intro .i-skip{position:absolute;right:max(16px,3vw);bottom:max(16px,3vh);background:transparent;color:var(--fg-2);
+  border:1px solid var(--line);border-radius:999px;padding:10px 18px;font:600 .9rem var(--body);cursor:pointer;min-height:44px}
+#intro .i-skip:hover,#intro .i-skip:focus-visible{color:#fff;border-color:var(--pink);box-shadow:0 0 14px rgba(255,46,154,.45)}
+@keyframes i-pitch{0%{opacity:1;transform:translate(-62vw,34vh) rotate(0) scale(.55)}55%{opacity:1;transform:translate(-22vw,-14vh) rotate(420deg) scale(.85)}100%{opacity:1;transform:translate(0,0) rotate(760deg) scale(1)}}
+@keyframes i-pop{from{opacity:1;transform:rotate(760deg) scale(1)}to{opacity:0;transform:rotate(800deg) scale(.2)}}
+@keyframes i-ring{0%{opacity:1;transform:scale(.6)}100%{opacity:0;transform:scale(9)}}
+@keyframes i-track{from{opacity:0;letter-spacing:.9em}to{opacity:1;letter-spacing:.32em}}
+@keyframes i-draw{to{stroke-dashoffset:0}}
+@keyframes i-up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes i-out{to{opacity:0;transform:scale(1.04);visibility:hidden}}
 </style>
 </head>
 <body>
+<div id="intro" role="presentation">
+  <svg class="i-ball g2" viewBox="-50 -50 100 100" aria-hidden="true"><circle r="44"/><path d="M-30 -33 C-10 -12 -10 12 -30 33"/><path d="M30 -33 C10 -12 10 12 30 33"/></svg><svg class="i-ball g1" viewBox="-50 -50 100 100" aria-hidden="true"><circle r="44"/><path d="M-30 -33 C-10 -12 -10 12 -30 33"/><path d="M30 -33 C10 -12 10 12 30 33"/></svg><svg class="i-ball" viewBox="-50 -50 100 100" aria-hidden="true"><circle r="44"/><path d="M-30 -33 C-10 -12 -10 12 -30 33"/><path d="M30 -33 C10 -12 10 12 30 33"/></svg>
+  <span class="i-flash" aria-hidden="true"></span>
+  <div class="i-stage" aria-hidden="true">
+    <span class="i-first">Sofia</span>
+    <span class="i-last">SHERBOURNE</span>
+    <svg class="i-num" viewBox="0 0 282 238"><text x="6" y="228">15</text></svg>
+    <p class="i-tag">CATCHER <b>/</b> UTILITY <b>/</b> CLASS OF 2032</p>
+  </div>
+  <button class="i-skip" type="button">Skip intro</button>
+</div>
+<script>(function(){var d=document.documentElement,el=document.getElementById('intro');if(!d.classList.contains('intro')){el.remove();return}
+var done=false;function end(){if(done)return;done=true;d.classList.remove('intro');try{sessionStorage.setItem('intro-seen','1')}catch(e){}el.remove()}
+setTimeout(end,5000);el.querySelector('.i-skip').addEventListener('click',end);el.addEventListener('click',function(e){if(e.target===el)end()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')end()});})()</script>
+
 <header class="bar">
   <div class="wrap">
     <a class="bar-name" href="#top">Sofia Sherbourne <b>15</b></a>
