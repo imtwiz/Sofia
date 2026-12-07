@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add('js')</script>
-<script>(function(){try{var d=document.documentElement;if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('intro-seen'))d.classList.add('intro')}catch(e){}})()</script>
+<script>(function(){try{var d=document.documentElement;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('intro')}catch(e){}})()</script>
 <title>Sofia Sherbourne | Softball Catcher &amp; Utility, Class of 2032 | St. Cloud, Florida</title>
 <meta name="description" content="Recruiting profile for Sofia Sherbourne #15, a 2032 softball catcher and utility player from St. Cloud, Florida. Career .492 AVG, .582 OBP, 44 stolen bases. Game video, GameChanger stats and contact info.">
 <link rel="canonical" href="https://sofiasherbourne.com/">
@@ -548,7 +548,7 @@ html.intro #intro{display:grid;position:fixed;inset:0;z-index:1000;place-items:c
   <button class="i-skip" type="button">Skip intro</button>
 </div>
 <script>(function(){var d=document.documentElement,el=document.getElementById('intro');if(!d.classList.contains('intro')){el.remove();return}
-var done=false;function end(){if(done)return;done=true;d.classList.remove('intro');try{sessionStorage.setItem('intro-seen','1')}catch(e){}el.remove()}
+var done=false;function end(){if(done)return;done=true;d.classList.remove('intro');el.remove()}
 setTimeout(end,5000);el.querySelector('.i-skip').addEventListener('click',end);el.addEventListener('click',function(e){if(e.target===el)end()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')end()});})()</script>
 
